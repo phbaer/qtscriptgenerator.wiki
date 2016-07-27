@@ -1,0 +1,2 @@
+Welcome to the qtscriptgenerator wiki!
+Hello! I am a new developer and I use your qtscript generator msvc 2015 qt5.6. I can't find how to contact with you and need to write here. I can't compile QtCore.so. It has some errors. Please fix it. Thanks!
